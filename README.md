@@ -73,6 +73,7 @@ Games marked with a *WEB* can be played in a browser.
  - [Fragments of Euclid](https://nusan.itch.io/fragments-of-euclid) - a game about exploring and solving puzzle in a mind-bending environment inspired by M.C. Escher.
  - [Hyperbolica](https://store.steampowered.com/app/1256230/Hyperbolica/) - a whimsical Non-Euclidean adventure with mind-bending worlds full of games, puzzles, mazes, and secrets!
  - [HyperRogue](http://www.roguetemple.com/z/hyper/) - tactical puzzle/roguelike on a hyperbolic plane.
+ - [Puzzle Fern](https://puzzlefern.com/) - *WEB* - browser logic and math puzzle collection featuring GF(2) Lights Out with an interactive linear-algebra solver, Nonograms, Killer Sudoku, KenKen, and Hashi.
  - [Sokyokuban](https://sokyokuban.com/) - *WEB* - Sokoban on a hyperbolic plane.
  - [Snake in the projective plane](https://ubavic.rs/snake/snake.html) - *WEB* - snake played in a fundamental polygon of a real projective plane.
  - [Syncro](https://rawegg.itch.io/syncro) - *WEB* - game challenges logical reasoning by the use of mathematics, conveying a graphical representation of a principle in the Automata Theory. 
