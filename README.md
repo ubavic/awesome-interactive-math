@@ -53,6 +53,7 @@ A curated list of tools that can be used for creating interactive mathematical e
  - [Fourier Cuboid](https://static.laszlokorte.de/fourier/), Laszlo Korte
  - [Interactive projective plane](https://ubavic.rs/work/interactive_projective_plane), Nikola Ubavić
  - [IsoVis](https://rawgit.com/csp256/IsoVis/master/IsoVis.html), Christopher Parker
+ - [myonlinetools.top Interactive Math & Algorithm Visualizers](https://myonlinetools.top/collections/interactive-math-and-algorithm-visualizers/), curated browser-local open-source math plotters, 3D gradient descent, fractals, Bezier curves, and algorithm visualizers
 
 ### Other awesomeness
 
