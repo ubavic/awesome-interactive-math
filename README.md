@@ -62,6 +62,7 @@ A curated list of tools that can be used for creating interactive mathematical e
  - [MLDemos](https://basilio.dev/), Basilio Noris
  - [Float exposed](https://float.exposed/0x000fffffffffffff), Bartosz Ciechanowski. Also other articles by the author.
  - [7 sets Venn Diagram](https://moebio.com/research/sevensets/), Santiago Ortiz
+ - [RoundProof](https://nazeeh111.github.io/RoundProof/) - Interactive proof explorer for binary32 residual kernels and AArch64 correct-rounding certificates ([source](https://github.com/nazeeh111/RoundProof)).
 
 ### Math games
 
