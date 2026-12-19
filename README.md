@@ -61,6 +61,7 @@ A curated list of tools that can be used for creating interactive mathematical e
  - [MIT Mathlets](https://mathlets.org/)
  - [MLDemos](https://basilio.dev/), Basilio Noris
  - [Float exposed](https://float.exposed/0x000fffffffffffff), Bartosz Ciechanowski. Also other articles by the author.
+ - [HTML Concept Labs](https://goolw374-arch.github.io/html-concept-labs/) - a collection of interactive explorables on convex optimization (8 experiments), each a single self-contained HTML file.
  - [7 sets Venn Diagram](https://moebio.com/research/sevensets/), Santiago Ortiz
 
 ### Math games
