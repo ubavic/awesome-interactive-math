@@ -53,6 +53,7 @@ A curated list of tools that can be used for creating interactive mathematical e
  - [Fourier Cuboid](https://static.laszlokorte.de/fourier/), Laszlo Korte
  - [Interactive projective plane](https://ubavic.rs/work/interactive_projective_plane), Nikola Ubavić
  - [IsoVis](https://rawgit.com/csp256/IsoVis/master/IsoVis.html), Christopher Parker
+ - [I'm Nene Slope & Matrix Calculators](https://nene.im/slope-calculator), interactive SVG coordinate graph and step-by-step [2x2 & 3x3 Matrix Calculator](https://nene.im/matrix-calculator)
 
 ### Other awesomeness
 
